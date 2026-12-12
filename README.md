@@ -21,4 +21,4 @@ Data → Cleaning → Analysis → Visualization → Dashboard → Business Insi
 ## Tools
 Python, Pandas, NumPy, Matplotlib, Plotly
 
-Live dashboard:
+Live dashboard: https://rathodvishal0720-d.github.io/sales-data-analysis-dashboard/
